@@ -1,0 +1,15 @@
+# Files larger than GitHub's 100 MB limit
+assets/works/视频-4月5日4-MP8GKXXLGYLYV.mp4
+视频/4月5日(4).mp4
+
+# Local OS/editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# Build/cache folders
+node_modules/
+dist/
+build/
+.cache/
